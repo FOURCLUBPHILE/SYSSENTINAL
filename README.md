@@ -5,9 +5,20 @@ A lightweight, real-time system health monitor built in Python. It tracks CPU, R
 
 📌 Features
 Real-Time Monitoring: Continuously tracks CPU, Memory, and Disk performance.
+
 Local Database Logging: Saves all system metrics to a local SQLite database (health_logs.db).
+
 Threshold Alerts: Triggers automatic console warnings if CPU or RAM usage exceeds 80%.
+
 Report Generation: Exports the collected database metrics into a clean CSV file for review.
+
+
+
+
+
+
+
+
 
 
 
